@@ -1,0 +1,18 @@
+cluster	malignancy_status	malignancy_reason
+0	Malignant	Observation cluster with CNV and myogenic evidence; retained as a malignant candidate.
+1	Malignant	Observation cluster with CNV and myogenic evidence; retained as a malignant candidate.
+2	Malignant	Observation cluster with CNV and myogenic evidence; retained as a malignant candidate.
+3	Malignant	Observation cluster with CNV and myogenic evidence; retained as a malignant candidate.
+4	Malignant	Observation cluster with CNV and myogenic evidence; retained as a malignant candidate.
+5	Malignant	Observation cluster with CNV and myogenic evidence; retained as a malignant candidate.
+6	Malignant	Observation cluster with CNV and myogenic evidence; retained as a malignant candidate.
+7	Malignant	Observation cluster with CNV and myogenic evidence; retained as a malignant candidate.
+8	Malignant	Observation cluster with CNV and myogenic evidence; retained as a malignant candidate.
+9	Malignant	Observation cluster with CNV and myogenic evidence; retained as a malignant candidate.
+10	Non-malignant	Monocyte-like internal inferCNV reference cluster with low CNV signal.
+11	Non-malignant	Endothelial-like internal inferCNV reference cluster with low CNV signal.
+12	Malignant	Observation cluster with CNV and myogenic evidence; retained as a malignant candidate.
+13	Uncertain	Low-CNV cluster excluded pending additional lineage and marker validation.
+14	Non-malignant	Lymphocyte-like internal inferCNV reference cluster with low CNV signal.
+15	Uncertain	Low-CNV cluster excluded pending additional lineage and marker validation.
+

@@ -1,0 +1,5 @@
+cluster	lineage_label	infercnv_group
+10	monocyte_like	ref_monocyte_cluster10
+11	endothelial_like	ref_endothelial_cluster11
+14	lymphocyte_like	ref_lymphocyte_cluster14
+

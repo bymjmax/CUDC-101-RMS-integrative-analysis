@@ -1,0 +1,12 @@
+Top 10 in network string_interactions.tsv ranked by MCC method
+Rank,Name,Score
+1,CDH2,1462.0
+2,CCN2,1260.0
+3,FGF8,1214.0
+4,ERBB2,914.0
+5,SPP1,762.0
+6,PTEN,746.0
+7,FGFR2,736.0
+8,RUNX2,633.0
+9,ANGPT1,603.0
+10,FGFR4,246.0
