@@ -1,0 +1,4 @@
+analysis	method	ERMS_samples	ARMS_samples	donors	tested_genes	FDR05	ARMS_up	ERMS_up	patient_correlation
+primary_malignant	TMM voom limma; patient-blocked duplicateCorrelation; recent-chemo adjusted	12	6	14	24883	2237	1342	786	0.514790452133366
+sensitivity_all_cells	TMM voom limma; patient-blocked duplicateCorrelation; recent-chemo adjusted	12	6	14	25176	1968	1239	632	0.504249086185143
+sensitivity_14_independent	TMM edgeR robust QL; one metadata-selected specimen per patient; recent-chemo adjusted	9	5	14	24450	1730	985	719	

@@ -1,0 +1,20 @@
+sample_id	original_id	donor_id	subtype	fusion_status	recent_chemo	sex	age	site	primary_metastasis	diagnosis_recurrent	table_S1_patient_ID	table_S1_row	mapping_note	independent_representative
+GSM5390457	SJRHB000026_R2	SJRHB26	ERMS	ERMS	NotRecent	F	4 yr	Pelvis (pelvis)	Primary	Recurrence	SJRHB00026_R2	4	exact_normalized_ID	1
+GSM5390458	SJRHB000026_R3	SJRHB26	ERMS	ERMS	Recent	F	5 yr	Pelvis (stomach)	Metastasis	Recurrence	SJRHB00026_R3	5	exact_normalized_ID	0
+GSM5390459	SJRHB010927_D1	SJRHB10927	ERMS	ERMS	NotRecent	F	5 yr	"Parapharyngeal (parapharyngeal)
+mass"	Primary	Diagnosis	SJRHB010927_D1	6	exact_normalized_ID	1
+GSM5390460	SJRHB010928_R1	SJRHB10928	ERMS	ERMS	Recent	M	9 yr	Prostate/bladder (prostate/bladder)	Primary	Diagnosis	SJRHB010928_R1	7	exact_normalized_ID	1
+GSM5390461	SJRHB011_D	SJRHB11	ERMS	ERMS	NotRecent	M	5 yr	Neck (infratemporal fossa)	Primary	Recurrence	SJRHB011_D	8	exact_normalized_ID	1
+GSM5390462	SJRHB012_R	SJRHB12	ERMS	ERMS	Recent	M	18 yr	Prostate (prostate)	Primary	Recurrence	SJRHB012_R	9	exact_normalized_ID	1
+GSM5390463	SJRHB012_S	SJRHB12	ERMS	ERMS	Recent	M	18 yr	Prostate (prostate/bladder)	Primary	Recurrence	SJRHB012_S	10	exact_normalized_ID	0
+GSM5390464	SJRHB012405_D1	SJRHB12405	ERMS	ERMS	Recent	F	8 yr	Abdomen/pelvis (abdomen/pelvis)	Primary	Recurrence	SJRHB012405_D1	11	exact_normalized_ID	1
+GSM5390465	SJRHB013758_D1	SJRHB13758	ERMS	ERMS	NotRecent	F	4 yr	Abdomen/pelvis (pelvis)	Primary	Diagnosis	SJRHB013758_D1	12	exact_normalized_ID	1
+GSM5390466	SJRHB013758_D2	SJRHB13758	ERMS	ERMS	Recent	F	5 yr	Abdomen/pelvis (abdomen/pelvis)	Primary	Diagnosis	SJRHB013758_D2	13	exact_normalized_ID	0
+GSM5390467	SJRHB049189_D1	SJRHB49189	ERMS	ERMS	Recent	M	8 mo	Prostate (prostate)	Primary	Diagnosis	SJRHB049189_D1	14	exact_normalized_ID	1
+GSM5390468	SJRHB030680_R1_sn	SJRHB30680	ERMS	ERMS	Recent	M	16 mo	Prostate (lung)	Metastasis	Recurrence	SJRHB030680_R1	15	exact_normalized_ID	1
+GSM5390469	SJRHB010468_D1	SJRHB10468	ARMS	ARMS (PAX7-FOXO1)	Recent	M	13 mo	Thigh (thigh)	Primary	Diagnosis	SJRHB010468_D1	16	exact_normalized_ID	1
+GSM5390470	SJRHB013757_D2	SJRHB13757	ARMS	ARMS (PAX7-FOXO1)	Recent	F	3 yr	Calf (calf)	Primary	Diagnosis	SJRHB013757_D2	17	exact_normalized_ID	1
+GSM5390471	SJRHB013759_A1	SJRHB13759	ARMS	ARMS (PAX3-FOXO1)	Recent	M	19 yr	Pelvis (chest)	Metastasis	Recurrence	SJRHB013759_A1	18	exact_normalized_ID	1
+GSM5390472	SJRHB013759_A2	SJRHB13759	ARMS	ARMS (PAX3-FOXO1)	Recent	M	19 yr	Pelvis (omentum)	Metastasis	Recurrence	SJRHB013759_A2	19	exact_normalized_ID	0
+GSM5390473	SJRHB046156_A1	SJRHB46156	ARMS	ARMS (PAX7-FOXO1)	NotRecent	F	16 yr	Forearm (breast)	Metastasis	Recurrence	SJRHB046156_R1	20	unique_patient_prefix_suffix_discrepancy	1
+GSM5390474	SJRHB031320_D1_sn	SJRHB31320	ARMS	ARMS (PAX7-FOXO1)	Recent	M	17 yr	Abdominal wall (abdominal wall)	Primary	Diagnosis	SJRHB031320_D1	21	exact_normalized_ID	1

@@ -1,0 +1,8 @@
+metric	value
+primary_DEGs	2128
+independent_sample_DEGs	1704
+primary_DE_tested_independent	2103
+primary_DE_same_direction_independent	2103
+primary_DE_significant_same_direction_independent	1355
+primary_DE_supported_both_sensitivities	1033
+logFC_spearman_primary_vs_independent	0.914792724855717
